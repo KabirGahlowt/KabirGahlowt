@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./assets/2025-08-1720-20-45-ezgif.com-video-to-gif-converter.gif" width="700px">
-</p>
-
 
 ---
 
