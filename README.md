@@ -2,9 +2,6 @@
 ---
 
 ## 🎯 About Me  
-✨ Curious, always learning and building  
-🌱 Currently diving into **DevOps + Cloud**  
-🤖 Love experimenting with **Machine Learning**    
 
 ---
 
